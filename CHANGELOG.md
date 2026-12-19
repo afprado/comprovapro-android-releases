@@ -2,6 +2,13 @@
 
 > Este arquivo registra o **status de distribuição**, não apenas o desenvolvimento. Uma versão aprovada localmente **não é** uma release pública.
 
+## Publicado em 19/12/2026 — 1.0.0 (build 24)
+
+- Catálogo Pro, importação Excel, revisões e numeração corrigida; aprovação funcional registrada pelo proprietário.
+- [Release publicada](https://github.com/afprado/comprovapro-android-releases/releases/tag/android-v1.0.0-build24), 85.046.221 bytes, SHA-256 `720cfe8c0f011d256f58c2e4708431568bf357cbb1f62a53e30d08343b5cb715`. Upload e download público PASS registrados na entrega.
+- [Ficha técnica Build 24](docs/BUILD24.md), assinatura e links oficiais.
+- Página comercial e manual atualizados e aprovados. Google Play não confirmada.
+
 ## Publicado em 22/11/2026 — 1.0.0 (build 15)
 
 - **Aprovação em Android real:** 22/11/2026.
@@ -20,4 +27,4 @@ Para próximos builds, acrescentar uma entrada com: versão, `versionCode`, data
 
 ---
 
-**Estado documental em 22/11/2026.**
+**Estado documental em 19/12/2026.**

@@ -4,7 +4,7 @@
 
 Repositório **público e exclusivo para a distribuição dos instaladores Android oficiais** do ComprovaPro. Aqui ficam as informações de versão, integridade, segurança e procedimentos de publicação para profissionais de desenvolvimento e suporte.
 
-> **Estado em 22/11/2026 — RELEASE PUBLICADA:** Android **1.0.0 / build 15** aprovado em aparelho real e publicado no GitHub Releases em **22/11/2026 às 15:24:42 UTC**, tag `android-v1.0.0-build15`. A API do GitHub confirmou **93.911.115 bytes** e SHA-256 idêntico ao APK original validado. **Validação concluída:** download em janela anônima pela Cloudflare Pages e conferência local do arquivo recebido (93.911.115 bytes, SHA-256 idêntico ao original): **PASS em 22/11/2026**. **Pendente:** migração do domínio comercial e liberação financeira do checkout.
+> **Estado em 19/12/2026 — RELEASE PUBLICADA:** Android **1.0.0 / Build 24 PRD**, aprovado pelo proprietário e publicado via GitHub Releases. Upload validado (85.046.221 bytes e SHA-256 abaixo), download público PASS registrado na entrega. A página comercial apresenta o Catálogo de serviços Pro e o manual atualizado.
 
 [**Consultar Releases**](https://github.com/afprado/comprovapro-android-releases/releases) · [**Site ComprovaPro**](https://comprovapro.app.br) · [**Segurança**](SECURITY.md) · [**Guia de publicação**](docs/RELEASE_CHECKLIST.md)
 
@@ -29,13 +29,13 @@ O código-fonte, o painel administrativo e as integrações de pagamento são ma
 
 ## 2. Onde baixar o aplicativo
 
-| Canal | Situação em 22/11/2026 | Orientação |
+| Canal | Situação em 19/12/2026 | Orientação |
 |---|---|---|
-| [GitHub Releases](https://github.com/afprado/comprovapro-android-releases/releases/tag/android-v1.0.0-build15) | **Versão 1.0.0 (build 15) publicada** | APK disponível como **asset da Release**; integridade registrada pelo GitHub e novamente confirmada após download anônimo em 22/11/2026 — **PASS** |
-| [Site oficial](https://comprovapro.app.br) | Página comercial existente; distribuição Android em preparação | Acessar a página oficial quando o lançamento for anunciado |
+| [GitHub Releases](https://github.com/afprado/comprovapro-android-releases/releases/tag/android-v1.0.0-build24) | **Versão 1.0.0 (build 24) publicada** | APK disponível como **asset da Release**; integridade do upload e download público registrados em 19/12/2026 — **PASS** |
+| [Site oficial](https://comprovapro.app.br) | Página comercial e distribuição Android aprovadas | Acessar a página oficial |
 | Google Play | Publicação não confirmada nesta data | Não instalar aplicativos semelhantes presumindo serem oficiais |
 
-**Não existe APK para baixar na árvore de arquivos (aba `Code`) deste repositório.** O instalador será distribuído como anexo de uma **Release**, nunca como commit comum ou arquivo enviado por terceiros.
+**Não existe APK para baixar na árvore de arquivos (aba `Code`) deste repositório.** O instalador é distribuído como anexo de uma **Release**, nunca como commit comum ou arquivo enviado por terceiros.
 
 ## 3. Versão aprovada para distribuição
 
@@ -44,22 +44,22 @@ O código-fonte, o painel administrativo e as integrações de pagamento são ma
 | Aplicativo | **ComprovaPro** |
 | Canal | Android · produção |
 | Versão | **1.0.0** |
-| Código interno | **15** |
+| Código interno | **24** |
 | Identificador Android | `com.inovasys.comprovapro` |
-| Arquivo aprovado | `ComprovaPro-1.0.0-versionCode15-release.apk` |
-| Tamanho do APK | **93.911.115 bytes** (aproximadamente 94 MB) |
-| SHA-256 do APK | `d9caad800197189cdf8b286a3c43ed614bb88e10b1ebf17222bc45fa842d847b` |
-| Situação | **Publicado e validado externamente em 22/11/2026 — PASS** |
+| Arquivo aprovado | `ComprovaPro-1.0.0-versionCode24-release.apk` |
+| Tamanho do APK | **85.046.221 bytes** (aproximadamente 85 MB) |
+| SHA-256 do APK | `720cfe8c0f011d256f58c2e4708431568bf357cbb1f62a53e30d08343b5cb715` |
+| Situação | **Publicado; download público PASS registrado em 19/12/2026** |
 
-**Validação realizada:** atualização do aplicativo em aparelho real, novo ícone e logotipo oficiais, login e preservação dos serviços existentes. Isso não é garantia de funcionamento em todos os modelos de Android.
+**Validação realizada:** configuração PRD, ausência dos endpoints HML, pacote, assinatura e integridade conferidos; proprietário aprovou o fluxo funcional e catálogo com 115 serviços de exemplo. Isso não é garantia de funcionamento em todos os modelos de Android.
 
-A ficha detalhada, incluindo o certificado de assinatura, está em [**Build 15 — informações verificáveis**](docs/BUILD15.md).
+A ficha detalhada, incluindo o certificado de assinatura, está em [**Build 24 — informações verificáveis**](docs/BUILD24.md).
 
 ## 4. Instalação e atualização segura
 
-Para instalar a release publicada no GitHub (enquanto o botão do site comercial ainda está em preparação):
+Para instalar a release publicada no GitHub ou pelo site oficial:
 
-1. Acesse a [release oficial do build 15](https://github.com/afprado/comprovapro-android-releases/releases/tag/android-v1.0.0-build15) ou utilize o [link direto do APK](https://github.com/afprado/comprovapro-android-releases/releases/download/android-v1.0.0-build15/ComprovaPro-1.0.0-versionCode15-release.apk). Verifique o SHA-256 antes de distribuir a terceiros.
+1. Acesse a [release oficial do build 24](https://github.com/afprado/comprovapro-android-releases/releases/tag/android-v1.0.0-build24) ou utilize o [link direto do APK](https://github.com/afprado/comprovapro-android-releases/releases/download/android-v1.0.0-build24/ComprovaPro-1.0.0-versionCode24-release.apk). Verifique o SHA-256 antes de distribuir a terceiros.
 2. Baixe o APK correspondente à versão anunciada e confira a procedência.
 3. Se já utiliza o aplicativo, **atualize sem desinstalar** para preservar a conta e os dados locais.
 4. Caso o Android solicite permissão para instalar um APK obtido pelo navegador, conceda-a somente se confiar na origem e no arquivo; depois é possível revogar a permissão.
@@ -78,11 +78,11 @@ flowchart TB
     DRAFT --> APPROVE{"Revisão e autorização"}
     APPROVE -- "Não" --> STOP
     APPROVE -- "Sim" --> PUB["Release pública com APK verificado"]
-    PUB --> SITE["Página oficial de download — Cloudflare Pages"]
+    PUB --> SITE["Página oficial de download"]
     SITE --> USER["Usuário Android"]
 ~~~
 
-**Separação de responsabilidades:** o GitHub Releases armazena a versão autorizada; a Cloudflare Pages hospeda a página de apresentação; os serviços de dados e cobrança operam em infraestrutura própria. **Publicar o APK não ativa pagamentos nem muda o domínio comercial.**
+**Separação de responsabilidades:** o GitHub Releases armazena a versão autorizada; a página comercial oferece o link de download; os serviços de dados e cobrança operam em infraestrutura própria. **Publicar o APK não ativa pagamentos nem muda o domínio comercial.**
 
 ## 6. Estrutura deste repositório
 
@@ -93,7 +93,8 @@ comprovapro-android-releases/
 ├── CHANGELOG.md               # Histórico de distribuição (publicação ≠ compilação)
 ├── .gitignore                 # Proteção contra versionamento de binários e segredos
 └── docs/
-    ├── BUILD15.md            # Versão 1.0.0 / build 15, hash, assinatura e notas da release
+    ├── BUILD15.md            # Registro histórico, preservado
+    ├── BUILD24.md            # Versão 1.0.0 / build 24, hash, assinatura e notas da release
     └── RELEASE_CHECKLIST.md  # Processo de publicação, verificação e rollback
 ~~~
 
@@ -103,7 +104,7 @@ Os APKs **não aparecem nessa árvore**, porque serão anexados exclusivamente �
 
 | Etapa | Controle obrigatório | Documento |
 |---|---|---|
-| Receber o binário | Verificar package, `versionCode`, tamanho e certificado | [Build 15](docs/BUILD15.md) |
+| Receber o binário | Verificar package, `versionCode`, tamanho e certificado | [Build 24](docs/BUILD24.md) |
 | Validar integridade | Calcular SHA-256 no arquivo original **e novamente no arquivo baixado** | [Checklist de release](docs/RELEASE_CHECKLIST.md) |
 | Publicar versão | Criar tag única, release em rascunho, revisão, publicação autorizada | [Checklist de release](docs/RELEASE_CHECKLIST.md) |
 | Divulgar aos clientes | Somente depois da publicação, atualizar link e metadados no site e conferir acesso sem login | [Checklist de release](docs/RELEASE_CHECKLIST.md) |
